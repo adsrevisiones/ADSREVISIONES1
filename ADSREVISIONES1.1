@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ADS Revisión Técnica de Viviendas</title>
+  <style>
+    /* 🎨 Estilo general con degradado */
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #2c3e50, #34495e, #16a085);
+      color: #fff;
+    }
+
+    header {
+      text-align: center;
+      padding: 2rem;
+      background: rgba(0, 0, 0, 0.4);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.8rem;
+      color: #f1c40f;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      margin-top: 0.5rem;
+      color: #ecf0f1;
+    }
+
+    section {
+      padding: 2rem;
+      text-align: center;
+    }
+
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      color: #f39c12;
+    }
+
+    /* 🔹 Tarjetas de planes */
+    .planes {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    .plan {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 12px;
+      padding: 1.5rem;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+      transition: transform 0.3s, background 0.3s;
+    }
+
+    .plan:hover {
+      transform: translateY(-8px);
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    .plan h3 {
+      margin-top: 0;
+      color: #1abc9c;
+    }
+
+    .precio {
+      font-size: 1.5rem;
+      color: #f1c40f;
+      font-weight: bold;
+      margin: 1rem 0;
+    }
+
+    ul {
+      text-align: left;
+      padding-left: 1.2rem;
+      color: #ecf0f1;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #27ae60;
+      color: white;
+      padding: 0.7rem 1.2rem;
+      margin-top: 1rem;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background: #219150;
+    }
+
+    /* 📅 Calendario */
+    .calendario {
+      margin: 2rem auto;
+      background: rgba(0, 0, 0, 0.3);
+      padding: 1.5rem;
+      border-radius: 12px;
+      max-width: 600px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      color: #fff;
+    }
+
+    th, td {
+      padding: 0.8rem;
+      border: 1px solid #ddd;
+      text-align: center;
+    }
+
+    th {
+      background: #1abc9c;
+    }
+
+    td.disponible {
+      background: #2ecc71;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    td.disponible:hover {
+      background: #27ae60;
+    }
+
+    td.no-disponible {
+      background: #7f8c8d;
+      color: #ccc;
+    }
+
+    footer {
+      background: rgba(0,0,0,0.6);
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 🏠 Encabezado -->
+  <header>
+    <h1>ADS Revisión Técnica de Viviendas</h1>
+    <p>Expertos en inspección de casas y departamentos con informes detallados</p>
+  </header>
+
+  <!-- 💰 Planes -->
+  <section>
+    <h2>Nuestros Planes</h2>
+    <div class="planes">
+      <div class="plan">
+        <h3>Plan Básico</h3>
+        <p class="precio">$1.800 / m²</p>
+        <ul>
+          <li>Revisión de pisos y muros</li>
+          <li>Elementos no estructurales</li>
+          <li>Puertas y ventanas</li>
+        </ul>
+        <a href="#contacto" class="btn">Reservar</a>
+      </div>
+
+      <div class="plan">
+        <h3>Plan Completo</h3>
+        <p class="precio">$2.200 / m²</p>
+        <ul>
+          <li>Todo lo del Plan Básico</li>
+          <li>Cocinas y baños</li>
+          <li>Detección de filtraciones</li>
+          <li>Informe técnico detallado</li>
+        </ul>
+        <a href="#contacto" class="btn">Reservar</a>
+      </div>
+
+      <div class="plan">
+        <h3>Plan Premium</h3>
+        <p class="precio">$2.800 / m²</p>
+        <ul>
+          <li>Todo lo del Plan Completo</li>
+          <li>Chequeo eléctrico básico</li>
+          <li>Gasfitería básica</li>
+          <li>Asesoría post-informe</li>
+        </ul>
+        <a href="#contacto" class="btn">Reservar</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 📅 Calendario -->
+  <section class="calendario">
+    <h2>Horario de Atención</h2>
+    <p>Lunes a Viernes: 08:00 - 18:00 | Sábados: 08:00 - 14:00</p>
+    <table>
+      <tr>
+        <th>Día</th>
+        <th>Horario</th>
+      </tr>
+      <tr>
+        <td>Lunes - Viernes</td>
+        <td class="disponible">08:00 - 18:00</td>
+      </tr>
+      <tr>
+        <td>Sábado</td>
+        <td class="disponible">08:00 - 14:00</td>
+      </tr>
+      <tr>
+        <td>Domingo</td>
+        <td class="no-disponible">Cerrado</td>
+      </tr>
+    </table>
+  </section>
+
+  <!-- 📞 Contacto -->
+  <section id="contacto">
+    <h2>Contáctanos</h2>
+    <p>Teléfonos: +569 32794974 | +569 46193840 | +569 73890743</p>
+    <p>Email: adsrevisiones.cl</p>
+    <a href="https://wa.me/56932794974?text=Hola%20quiero%20agendar%20una%20revisión%20técnica" target="_blank" class="btn">Escribir por WhatsApp</a>
+  </section>
+
+  <!-- ⚡ Footer -->
+  <footer>
+    <p>&copy; 2025 ADS Revisión Técnica de Viviendas - Todos los derechos reservados</p>
+  </footer>
+
+</body>
+</html>
+
+
